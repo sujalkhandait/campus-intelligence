@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Directory — CampusSphere Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80a70352210021dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#162D59',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001840',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-tertiary': '#2C1400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE2',
+        'light-on-tertiary-container': '#4C2701',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C6FB',
+        'dark-primary': '#B1C6FB',
+        'dark-on-primary': '#182F5B',
+        'dark-primary-container': '#162D59',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#6E3900',
+        'dark-on-secondary-container': '#FFDCC3',
+        'dark-tertiary': '#F8BA87',
+        'dark-on-tertiary': '#4C2701',
+        'dark-tertiary-container': '#4A2500',
+        'dark-on-tertiary-container': '#FFDCC2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#495E8C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex">
+
+  <aside id="sidebar" class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen flex flex-col justify-between transition-colors duration-surface-enter">
+    <div class="flex flex-col">
+      <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+        <button id="sidebar-toggle" type="button" aria-label="Toggle navigation sidebar" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container shrink-0">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
+        <div class="sidebar-label flex items-center gap-gutter-sm overflow-hidden">
+          <div class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg shrink-0">CS</div>
+          <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap">CampusSphere</span>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation" class="p-gutter-sm flex flex-col gap-gutter-xs">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">dashboard</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Dashboard</span>
+        </a>
+
+        <div class="flex flex-col">
+          <button type="button" class="nav-dropdown-btn flex items-center justify-between gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container w-full text-left" data-target="clubs-submenu" aria-expanded="false">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">groups</span>
+              <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Clubs</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] text-light-on-surface-variant dropdown-chevron">chevron_right</span>
+          </button>
+          <div id="clubs-submenu" class="sidebar-label hidden pl-9 pr-gutter-xs py-gutter-xs flex flex-col gap-0.5">
+            <a href="../club-directory/ClubDirectory.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Club Directory</a>
+            <a href="../recruitment-portal/RecruitmentPortal.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Recruitment Portal</a>
+            <a href="../my-club/MyClub.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">My Club</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col">
+          <button type="button" class="nav-dropdown-btn flex items-center justify-between gap-gutter-sm px-gutter-sm py-2.5 rounded bg-light-primary-container/50 text-light-primary w-full text-left" data-target="placement-submenu" aria-expanded="true">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">work</span>
+              <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Placement</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] dropdown-chevron">expand_more</span>
+          </button>
+          <div id="placement-submenu" class="sidebar-label pl-9 pr-gutter-xs py-gutter-xs flex flex-col gap-0.5">
+            <a href="../company-directory/CompanyDirectory.html" aria-current="page" class="px-gutter-sm py-1.5 rounded bg-light-primary text-light-on-primary text-label-lg">Company Directory</a>
+            <a href="../past-data/PastData.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Past Data</a>
+            <a href="../question-bank/QuestionBank.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Question Bank</a>
+            <a href="../alumni-connect/AlumniConnect.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Alumni Connect</a>
+            <a href="../my-prep/MyPrep.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">My Prep</a>
+          </div>
+        </div>
+
+        <a href="../ai-analysis/AIAnalysis.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">analytics</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap">AI Analysis</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">person</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Profile</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-headline text-label-lg shrink-0">AS</div>
+      <div class="sidebar-label overflow-hidden">
+        <p class="font-body text-label-lg text-light-on-surface truncate">Aarav Sharma</p>
+        <p class="font-mono text-label-sm text-light-on-surface-variant truncate">2023BCS0418 · Sem 7</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-body text-label-lg text-light-on-surface-variant">Placement</span>
+        <span class="text-light-outline-variant">/</span>
+        <span class="font-body text-label-lg text-light-on-surface">Company Directory</span>
+      </div>
+      <nav aria-label="Portal switch" class="flex items-center gap-gutter-sm">
+        <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+          <span class="font-body text-label-lg">Home</span>
+        </a>
+        <a href="../login/Login.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+          <span class="font-body text-label-lg">Login</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface">Visiting Company Directory</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Click any recruiter card to inspect hiring rounds, core topics asked, CTC package, role, and annual intake.</p>
+        </div>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input id="company-search" type="search" placeholder="Search company or role..." class="rounded border border-light-outline-variant bg-light-surface-container-lowest pl-9 pr-gutter-md py-1.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <button type="button" data-company="atlassian" class="company-card text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg hover:border-light-primary flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md shrink-0">AT</div>
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Atlassian</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">SDE-1 (Full-Time)</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">62 LPA</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/60">
+            <span class="font-body text-label-sm text-light-on-surface-variant">~6 Hires / Year · 4 Rounds</span>
+            <span class="font-body text-label-lg text-light-primary">View Details →</span>
+          </div>
+        </button>
+
+        <button type="button" data-company="adobe" class="company-card text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg hover:border-light-primary flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-error text-light-on-error flex items-center justify-center font-headline text-title-md shrink-0">AD</div>
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Adobe Systems</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Member of Technical Staff</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">44 LPA</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/60">
+            <span class="font-body text-label-sm text-light-on-surface-variant">~9 Hires / Year · 4 Rounds</span>
+            <span class="font-body text-label-lg text-light-primary">View Details →</span>
+          </div>
+        </button>
+
+        <button type="button" data-company="goldman" class="company-card text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg hover:border-light-primary flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-secondary text-light-on-secondary flex items-center justify-center font-headline text-title-md shrink-0">GS</div>
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Goldman Sachs</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Engineering Analyst</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">24 LPA</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/60">
+            <span class="font-body text-label-sm text-light-on-surface-variant">~14 Hires / Year · 3 Rounds</span>
+            <span class="font-body text-label-lg text-light-primary">View Details →</span>
+          </div>
+        </button>
+
+        <button type="button" data-company="microsoft" class="company-card text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg hover:border-light-primary flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-headline text-title-md shrink-0">MS</div>
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Microsoft</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Software Engineer</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">51 LPA</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/60">
+            <span class="font-body text-label-sm text-light-on-surface-variant">~12 Hires / Year · 4 Rounds</span>
+            <span class="font-body text-label-lg text-light-primary">View Details →</span>
+          </div>
+        </button>
+
+        <button type="button" data-company="qualcomm" class="company-card text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg hover:border-light-primary flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-light-tertiary text-light-on-tertiary flex items-center justify-center font-headline text-title-md shrink-0">QC</div>
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Qualcomm</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Embedded Systems Engineer</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">29 LPA</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/60">
+            <span class="font-body text-label-sm text-light-on-surface-variant">~8 Hires / Year · 3 Rounds</span>
+            <span class="font-body text-label-lg text-light-primary">View Details →</span>
+          </div>
+        </button>
+
+        <button type="button" data-company="deloitte" class="company-card text-left bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg hover:border-light-primary flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-11 h-11 rounded bg-success text-on-success flex items-center justify-center font-headline text-title-md shrink-0">DL</div>
+              <div>
+                <h2 class="font-headline text-title-lg text-light-on-surface">Deloitte USI</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Tech Analyst</p>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">11.5 LPA</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant/60">
+            <span class="font-body text-label-sm text-light-on-surface-variant">~28 Hires / Year · 3 Rounds</span>
+            <span class="font-body text-label-lg text-light-primary">View Details →</span>
+          </div>
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <!-- Company Detail Modal -->
+  <div id="company-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-lg">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-3xl w-full max-h-[90vh] overflow-y-auto flex flex-col">
+      <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between sticky top-0 bg-light-surface-container-lowest">
+        <div>
+          <h2 id="cm-name" class="font-headline text-headline-md text-light-on-surface">Atlassian</h2>
+          <p id="cm-role" class="font-body text-body-md text-light-on-surface-variant">SDE-1 (Full-Time)</p>
+        </div>
+        <button id="cm-close" type="button" aria-label="Close company details" class="w-9 h-9 rounded flex items-center justify-center hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-3 gap-gutter-md">
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-body text-label-sm text-light-on-surface-variant">Package Offered</p>
+            <p id="cm-pkg" class="font-mono text-title-lg text-light-primary tabular-nums">62 LPA</p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-body text-label-sm text-light-on-surface-variant">Annual Intake</p>
+            <p id="cm-hires" class="font-mono text-title-lg text-light-on-surface tabular-nums">~6 Students</p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low">
+            <p class="font-body text-label-sm text-light-on-surface-variant">Min CGPA</p>
+            <p id="cm-cgpa" class="font-mono text-title-lg text-light-on-surface tabular-nums">7.5</p>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-headline text-title-lg text-light-on-surface mb-gutter-sm">Selection Rounds</h3>
+          <ol id="cm-rounds" class="flex flex-col gap-gutter-sm"></ol>
+        </div>
+        <div>
+          <h3 class="font-headline text-title-lg text-light-on-surface mb-gutter-sm">Frequently Asked Topics</h3>
+          <div id="cm-topics" class="flex flex-wrap gap-gutter-sm"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const toggleBtn = document.getElementById('sidebar-toggle');
+    let collapsed = false;
+    toggleBtn.addEventListener('click', () => {
+      collapsed = !collapsed;
+      sidebar.classList.toggle('w-64', !collapsed);
+      sidebar.classList.toggle('w-[72px]', collapsed);
+      document.querySelectorAll('.sidebar-label').forEach(el => el.classList.toggle('hidden', collapsed));
+    });
+    document.querySelectorAll('.nav-dropdown-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (collapsed) {
+          collapsed = false;
+          sidebar.classList.add('w-64');
+          sidebar.classList.remove('w-[72px]');
+          document.querySelectorAll('.sidebar-label').forEach(el => el.classList.remove('hidden'));
+        }
+        const target = document.getElementById(btn.dataset.target);
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        target.classList.toggle('hidden', expanded);
+        const chevron = btn.querySelector('.dropdown-chevron');
+        if (chevron) chevron.textContent = expanded ? 'chevron_right' : 'expand_more';
+      });
+    });
+
+    document.getElementById('company-search').addEventListener('input', e => {
+      const q = e.target.value.toLowerCase();
+      document.querySelectorAll('.company-card').forEach(c => c.classList.toggle('hidden', !c.textContent.toLowerCase().includes(q)));
+    });
+
+    const companies = {
+      atlassian: { name: 'Atlassian', role: 'SDE-1 (Full-Time)', pkg: '62 LPA', hires: '~6 Students', cgpa: '7.5', rounds: ['Round 1: HackerRank OA (3 DSA Medium-Hard, 90 mins)', 'Round 2: Data Structures & Concurrency Coding', 'Round 3: Low-Level System Design (LLD)', 'Round 4: Values & Management Fit'], topics: ['Graphs', 'Rate Limiter LLD', 'HashMaps', 'Multithreading', 'SQL Joins'] },
+      adobe: { name: 'Adobe Systems', role: 'Member of Technical Staff', pkg: '44 LPA', hires: '~9 Students', cgpa: '7.0', rounds: ['Round 1: Aptitude + 2 Coding Questions', 'Round 2: Technical Interview (DSA + OS)', 'Round 3: System Architecture & Projects', 'Round 4: Director Round'], topics: ['Dynamic Programming', 'Operating Systems', 'Trees', 'DBMS Indexing', 'C++ Pointers'] },
+      goldman: { name: 'Goldman Sachs', role: 'Engineering Analyst', pkg: '24 LPA', hires: '~14 Students', cgpa: '7.0', rounds: ['Round 1: Quant + CS Fundamentals + 2 Coding', 'Round 2: CoderPad Live Coding', 'Round 3: Superday Technical & Behavioral'], topics: ['Probability & Puzzles', 'Arrays & Strings', 'SQL Window Functions', 'OOP'] },
+      microsoft: { name: 'Microsoft', role: 'Software Engineer', pkg: '51 LPA', hires: '~12 Students', cgpa: '7.5', rounds: ['Round 1: Codility OA (2 Medium DSA)', 'Round 2: Technical DSA 1', 'Round 3: Technical DSA + Design', 'Round 4: AA (As Appropriate) Round'], topics: ['Trees & BST', 'Tries', 'System Design', 'Bit Manipulation'] },
+      qualcomm: { name: 'Qualcomm', role: 'Embedded Systems Engineer', pkg: '29 LPA', hires: '~8 Students', cgpa: '7.0', rounds: ['Round 1: C, OS & Digital Logic Test', 'Round 2: Embedded C & RTOS Interview', 'Round 3: Architecture & HR'], topics: ['C Memory Layout', 'RTOS Scheduling', 'Bitwise Ops', 'Computer Architecture'] },
+      deloitte: { name: 'Deloitte USI', role: 'Tech Analyst', pkg: '11.5 LPA', hires: '~28 Students', cgpa: '6.5', rounds: ['Round 1: AMCAT Aptitude & English', 'Round 2: JAM / Group Discussion', 'Round 3: Technical + HR Interview'], topics: ['SQL Queries', 'OOP Concepts', 'DBMS Normalization', 'Case Studies'] }
+    };
+
+    const modal = document.getElementById('company-modal');
+    document.querySelectorAll('.company-card').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const d = companies[btn.dataset.company];
+        document.getElementById('cm-name').textContent = d.name;
+        document.getElementById('cm-role').textContent = d.role;
+        document.getElementById('cm-pkg').textContent = d.pkg;
+        document.getElementById('cm-hires').textContent = d.hires;
+        document.getElementById('cm-cgpa').textContent = d.cgpa;
+        document.getElementById('cm-rounds').innerHTML = d.rounds.map(r => `<li class="p-gutter-sm rounded bg-light-surface-container-low font-body text-body-md text-light-on-surface">${r}</li>`).join('');
+        document.getElementById('cm-topics').innerHTML = d.topics.map(t => `<span class="px-gutter-sm py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm">${t}</span>`).join('');
+        modal.classList.remove('hidden');
+      });
+    });
+    document.getElementById('cm-close').addEventListener('click', () => modal.classList.add('hidden'));
+    modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+  </script>
+
+
+</body></html>

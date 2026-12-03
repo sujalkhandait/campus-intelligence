@@ -1,0 +1,401 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Question Bank — CampusSphere Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80a70352210021dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#162D59',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001840',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-tertiary': '#2C1400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE2',
+        'light-on-tertiary-container': '#4C2701',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C6FB',
+        'dark-primary': '#B1C6FB',
+        'dark-on-primary': '#182F5B',
+        'dark-primary-container': '#162D59',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#6E3900',
+        'dark-on-secondary-container': '#FFDCC3',
+        'dark-tertiary': '#F8BA87',
+        'dark-on-tertiary': '#4C2701',
+        'dark-tertiary-container': '#4A2500',
+        'dark-on-tertiary-container': '#FFDCC2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#495E8C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex">
+
+  <aside id="sidebar" class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen flex flex-col justify-between transition-colors duration-surface-enter">
+    <div class="flex flex-col">
+      <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+        <button id="sidebar-toggle" type="button" aria-label="Toggle navigation sidebar" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container shrink-0">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
+        <div class="sidebar-label flex items-center gap-gutter-sm overflow-hidden">
+          <div class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg shrink-0">CS</div>
+          <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap">CampusSphere</span>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation" class="p-gutter-sm flex flex-col gap-gutter-xs">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">dashboard</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Dashboard</span>
+        </a>
+
+        <div class="flex flex-col">
+          <button type="button" class="nav-dropdown-btn flex items-center justify-between gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container w-full text-left" data-target="clubs-submenu" aria-expanded="false">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">groups</span>
+              <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Clubs</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] text-light-on-surface-variant dropdown-chevron">chevron_right</span>
+          </button>
+          <div id="clubs-submenu" class="sidebar-label hidden pl-9 pr-gutter-xs py-gutter-xs flex flex-col gap-0.5">
+            <a href="../club-directory/ClubDirectory.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Club Directory</a>
+            <a href="../recruitment-portal/RecruitmentPortal.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Recruitment Portal</a>
+            <a href="../my-club/MyClub.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">My Club</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col">
+          <button type="button" class="nav-dropdown-btn flex items-center justify-between gap-gutter-sm px-gutter-sm py-2.5 rounded bg-light-primary-container/50 text-light-primary w-full text-left" data-target="placement-submenu" aria-expanded="true">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">work</span>
+              <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Placement</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] dropdown-chevron">expand_more</span>
+          </button>
+          <div id="placement-submenu" class="sidebar-label pl-9 pr-gutter-xs py-gutter-xs flex flex-col gap-0.5">
+            <a href="../company-directory/CompanyDirectory.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Company Directory</a>
+            <a href="../past-data/PastData.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Past Data</a>
+            <a href="../question-bank/QuestionBank.html" aria-current="page" class="px-gutter-sm py-1.5 rounded bg-light-primary text-light-on-primary text-label-lg">Question Bank</a>
+            <a href="../alumni-connect/AlumniConnect.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Alumni Connect</a>
+            <a href="../my-prep/MyPrep.html" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">My Prep</a>
+          </div>
+        </div>
+
+        <a href="../ai-analysis/AIAnalysis.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">analytics</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap">AI Analysis</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">person</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap">Profile</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-headline text-label-lg shrink-0">AS</div>
+      <div class="sidebar-label overflow-hidden">
+        <p class="font-body text-label-lg text-light-on-surface truncate">Aarav Sharma</p>
+        <p class="font-mono text-label-sm text-light-on-surface-variant truncate">2023BCS0418 · Sem 7</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-body text-label-lg text-light-on-surface-variant">Placement</span>
+        <span class="text-light-outline-variant">/</span>
+        <span class="font-body text-label-lg text-light-on-surface">Question Bank</span>
+      </div>
+      <nav aria-label="Portal switch" class="flex items-center gap-gutter-sm">
+        <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+          <span class="font-body text-label-lg">Home</span>
+        </a>
+        <a href="../login/Login.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+          <span class="font-body text-label-lg">Login</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface">Placement Question Bank</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">Browse alumni interview feedback, aptitude, coding, and SQL questions sorted by company, difficulty, or year.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <select id="qb-company" aria-label="Filter by company" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-1.5 font-body text-body-md">
+            <option value="all">All Companies</option>
+            <option value="Atlassian">Atlassian</option>
+            <option value="Adobe">Adobe</option>
+            <option value="Goldman Sachs">Goldman Sachs</option>
+            <option value="Microsoft">Microsoft</option>
+          </select>
+          <select id="qb-diff" aria-label="Filter by difficulty" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-1.5 font-body text-body-md">
+            <option value="all">All Difficulties</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+          <select id="qb-year" aria-label="Filter by year" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-1.5 font-body text-body-md">
+            <option value="all">All Years</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- 4 Category Cards -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+        <button type="button" data-cat="Alumni Feedback" class="qb-cat-card text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded p-gutter-md flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[22px] text-light-primary">forum</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">38 Notes</span>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface">Alumni Feedback</h2>
+            <p class="font-body text-label-sm text-light-on-surface-variant">Real interview experiences &amp; round tips</p>
+          </div>
+        </button>
+
+        <button type="button" data-cat="Aptitude" class="qb-cat-card text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded p-gutter-md flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary">calculate</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">120 Qs</span>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface">Aptitude Questions</h2>
+            <p class="font-body text-label-sm text-light-on-surface-variant">Quant, probability &amp; logical reasoning</p>
+          </div>
+        </button>
+
+        <button type="button" data-cat="Coding" class="qb-cat-card text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded p-gutter-md flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[22px] text-light-primary">code</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">240 Qs</span>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface">Coding &amp; DSA</h2>
+            <p class="font-body text-label-sm text-light-on-surface-variant">OA &amp; live whiteboard problems</p>
+          </div>
+        </button>
+
+        <button type="button" data-cat="SQL" class="qb-cat-card text-left bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded p-gutter-md flex flex-col justify-between gap-gutter-sm h-full">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-[22px] text-accent">database</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">65 Qs</span>
+          </div>
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface">SQL &amp; DBMS</h2>
+            <p class="font-body text-label-sm text-light-on-surface-variant">Joins, window functions &amp; indexing</p>
+          </div>
+        </button>
+      </section>
+
+      <!-- Questions List -->
+      <section id="qb-list" class="flex flex-col gap-gutter-sm"></section>
+    </main>
+  </div>
+
+  <script>
+    const sidebar = document.getElementById('sidebar');
+    const toggleBtn = document.getElementById('sidebar-toggle');
+    let collapsed = false;
+    toggleBtn.addEventListener('click', () => {
+      collapsed = !collapsed;
+      sidebar.classList.toggle('w-64', !collapsed);
+      sidebar.classList.toggle('w-[72px]', collapsed);
+      document.querySelectorAll('.sidebar-label').forEach(el => el.classList.toggle('hidden', collapsed));
+    });
+    document.querySelectorAll('.nav-dropdown-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (collapsed) {
+          collapsed = false;
+          sidebar.classList.add('w-64');
+          sidebar.classList.remove('w-[72px]');
+          document.querySelectorAll('.sidebar-label').forEach(el => el.classList.remove('hidden'));
+        }
+        const target = document.getElementById(btn.dataset.target);
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        target.classList.toggle('hidden', expanded);
+        const chevron = btn.querySelector('.dropdown-chevron');
+        if (chevron) chevron.textContent = expanded ? 'chevron_right' : 'expand_more';
+      });
+    });
+
+    const items = [
+      { cat: 'Coding', title: 'Design a Token Bucket Rate Limiter with Thread Safety', company: 'Atlassian', diff: 'Hard', year: 2026, topic: 'Concurrency & LLD' },
+      { cat: 'SQL', title: 'Top 3 Salaries per Department Using DENSE_RANK()', company: 'Goldman Sachs', diff: 'Medium', year: 2026, topic: 'Window Functions' },
+      { cat: 'Alumni Feedback', title: 'Atlassian SDE-1: Focus on clean modular code over clever one-liners', company: 'Atlassian', diff: 'Medium', year: 2026, topic: 'Interview Strategy' },
+      { cat: 'Coding', title: 'Longest Substring with At Most K Distinct Characters', company: 'Microsoft', diff: 'Medium', year: 2025, topic: 'Sliding Window' },
+      { cat: 'Aptitude', title: 'Conditional Probability: Two-Dice Sum & Bayes Theorem Set', company: 'Goldman Sachs', diff: 'Hard', year: 2025, topic: 'Probability' },
+      { cat: 'Coding', title: 'Minimum Cost to Connect All Cities (Kruskal MST)', company: 'Adobe', diff: 'Easy', year: 2025, topic: 'Graphs' }
+    ];
+
+    let activeCat = 'all';
+    document.querySelectorAll('.qb-cat-card').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = activeCat === btn.dataset.cat ? 'all' : btn.dataset.cat;
+        document.querySelectorAll('.qb-cat-card').forEach(b => b.classList.toggle('border-light-primary', b.dataset.cat === activeCat));
+        renderList();
+      });
+    });
+
+    function renderList() {
+      const comp = document.getElementById('qb-company').value;
+      const diff = document.getElementById('qb-diff').value;
+      const yr = document.getElementById('qb-year').value;
+      const filtered = items.filter(i =>
+        (activeCat === 'all' || i.cat === activeCat) &&
+        (comp === 'all' || i.company === comp) &&
+        (diff === 'all' || i.diff === diff) &&
+        (yr === 'all' || String(i.year) === yr)
+      );
+      document.getElementById('qb-list').innerHTML = filtered.map(i => `
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <div class="flex items-center gap-gutter-sm mb-1">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-sm">${i.cat}</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant">${i.topic}</span>
+            </div>
+            <h3 class="font-body text-title-md text-light-on-surface">${i.title}</h3>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="font-body text-label-lg text-light-on-surface">${i.company}</span>
+            <span class="px-gutter-sm py-0.5 rounded-full ${i.diff === 'Hard' ? 'bg-light-error-container text-light-on-error-container' : i.diff === 'Medium' ? 'bg-warning-container text-on-warning-container' : 'bg-success-container text-on-success-container'} font-body text-label-sm">${i.diff}</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">${i.year}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+    ['qb-company', 'qb-diff', 'qb-year'].forEach(id => document.getElementById(id).addEventListener('change', renderList));
+    renderList();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Directory — CampusSphere Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80a70352210021dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#162D59',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001840',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-tertiary': '#2C1400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE2',
+        'light-on-tertiary-container': '#4C2701',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C6FB',
+        'dark-primary': '#B1C6FB',
+        'dark-on-primary': '#182F5B',
+        'dark-primary-container': '#162D59',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#6E3900',
+        'dark-on-secondary-container': '#FFDCC3',
+        'dark-tertiary': '#F8BA87',
+        'dark-on-tertiary': '#4C2701',
+        'dark-tertiary-container': '#4A2500',
+        'dark-on-tertiary-container': '#FFDCC2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#495E8C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex">
+
+  <!-- Collapsible Left Sidebar Navigation (Exact Shell Parity with Dashboard) -->
+  <aside id="sidebar" class="w-64 shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen flex flex-col justify-between transition-colors duration-surface-enter">
+    <div class="flex flex-col">
+      <!-- Top Hamburger & Brand Row -->
+      <div class="h-16 px-gutter-md border-b border-light-outline-variant flex items-center gap-gutter-sm">
+        <button id="sidebar-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation sidebar" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
+        <div class="sidebar-label flex items-center gap-gutter-sm overflow-hidden">
+          <div class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg shrink-0">CS</div>
+          <span class="font-headline text-title-md text-light-on-surface whitespace-nowrap" data-design-text-token="title-md">CampusSphere</span>
+        </div>
+      </div>
+
+      <!-- Primary Navigation Links -->
+      <nav aria-label="Main navigation" class="p-gutter-sm flex flex-col gap-gutter-xs">
+        <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">dashboard</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Dashboard</span>
+        </a>
+
+        <!-- Clubs Dropdown (Active Group) -->
+        <div class="flex flex-col">
+          <button type="button" class="nav-dropdown-btn flex items-center justify-between gap-gutter-sm px-gutter-sm py-2.5 rounded bg-light-primary-container/50 text-light-primary transition-colors duration-state-change w-full text-left" data-target="clubs-submenu" aria-expanded="true">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">groups</span>
+              <span class="sidebar-label font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Clubs</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] dropdown-chevron">expand_more</span>
+          </button>
+          <div id="clubs-submenu" class="sidebar-label pl-9 pr-gutter-xs py-gutter-xs flex flex-col gap-0.5">
+            <a href="../club-directory/ClubDirectory.html" aria-current="page" class="px-gutter-sm py-1.5 rounded bg-light-primary text-light-on-primary text-label-lg">Club Directory</a>
+            <a href="#recruitment-portal" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Recruitment Portal</a>
+            <a href="#my-club" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">My Club</a>
+          </div>
+        </div>
+
+        <!-- Placement Dropdown -->
+        <div class="flex flex-col">
+          <button type="button" class="nav-dropdown-btn flex items-center justify-between gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change w-full text-left" data-target="placement-submenu" aria-expanded="false">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">work</span>
+              <span class="sidebar-label font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Placement</span>
+            </span>
+            <span class="sidebar-label material-symbols-outlined text-[18px] text-light-outline dropdown-chevron">chevron_right</span>
+          </button>
+          <div id="placement-submenu" class="sidebar-label hidden pl-9 pr-gutter-xs py-gutter-xs flex flex-col gap-0.5">
+            <a href="#company-directory" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Company Directory</a>
+            <a href="#past-data" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Past Data</a>
+            <a href="#question-bank" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Question Bank</a>
+            <a href="#alumni-connect" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">Alumni Connect</a>
+            <a href="#my-prep" class="px-gutter-sm py-1.5 rounded text-body-md text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface">My Prep</a>
+          </div>
+        </div>
+
+        <a href="#ai-analysis" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">analytics</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">AI Analysis</span>
+        </a>
+
+        <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-sm py-2.5 rounded text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px] shrink-0 text-light-on-surface-variant">person</span>
+          <span class="sidebar-label font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Profile</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Student Identity Strip -->
+    <div class="p-gutter-md border-t border-light-outline-variant flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-headline text-label-lg shrink-0">AS</div>
+      <div class="sidebar-label overflow-hidden">
+        <p class="font-body text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Aarav Sharma</p>
+        <p class="font-mono text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">2023BCS0418 · Sem 7</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Workspace Column -->
+  <div class="flex-1 flex flex-col min-w-0">
+
+    <!-- Top Utility Bar with Home / Login Switcher -->
+    <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-body text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Clubs</span>
+        <span class="text-light-outline-variant">/</span>
+        <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Club Directory</span>
+      </div>
+
+      <nav aria-label="Portal switch" class="flex items-center gap-gutter-sm">
+        <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="../login/Login.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+          <span class="font-body text-label-lg" data-design-text-token="label-lg">Login</span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Club Directory Content -->
+    <main class="p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+
+      <!-- Directory Header & Filter Bar -->
+      <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Student Club Directory</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Select any club card to inspect its management committee, motto, past event winners, and photo gallery.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="club-search" type="search" placeholder="Search clubs or presidents..." class="rounded border border-light-outline-variant bg-light-surface-container-lowest pl-9 pr-gutter-md py-1.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </div>
+          <div class="inline-flex p-1 rounded bg-light-surface-container border border-light-outline-variant gap-1">
+            <button type="button" data-cat="all" class="cat-btn px-gutter-sm py-1 rounded-sm bg-light-surface-container-lowest text-light-primary font-body text-label-lg">All</button>
+            <button type="button" data-cat="Technical" class="cat-btn px-gutter-sm py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg">Technical</button>
+            <button type="button" data-cat="Cultural" class="cat-btn px-gutter-sm py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg">Cultural</button>
+            <button type="button" data-cat="Literary" class="cat-btn px-gutter-sm py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg">Literary</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Club Cards Grid -->
+      <section id="club-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-gutter-lg items-stretch">
+
+        <!-- Club 1: ACM Student Chapter -->
+        <button type="button" data-club-id="acm" data-category="Technical" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="club-card text-left group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change flex flex-col h-full">
+          <div class="h-48 w-full overflow-hidden bg-light-surface-container-high relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwS_AYgHxYDeklVGAf1pBCuJHjUneJlrJnlWx8hhJvPD24JNCfLo2JIt5z8c3rMHlWy53cCUNQNw3mjQXfjpnWheMCG3FayROTX3EEwh6XTkSg32qzVyQ2LomjL-M0HUW0JAiB5ruGVt1Otypj0mrNUPHqaF46-RVCj-sSkM4ATbmLrujx4hSZf1NDY92g9G2hAxyf-abgSyZQLM6dleKkQOyrDOXDqf7sRlht8u9vsZkaOyY6s3ze" alt="ACM Student Chapter coding hackathon" class="w-full h-full object-cover" data-stitch-original-src="2a3a6b1bc1be7a10===../../images/club_acm_cover.jpg">
+            <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 text-light-primary font-body text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Technical</span>
+          </div>
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md flex-1">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md shrink-0">AC</div>
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-md">ACM Student Chapter</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">President: <span class="text-light-on-surface font-medium">Aarav Sharma</span></p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-light-outline group-hover:text-light-primary">arrow_forward</span>
+          </div>
+        </button>
+
+        <!-- Club 2: Robotics & Automation Society -->
+        <button type="button" data-club-id="robotics" data-category="Technical" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="club-card text-left group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change flex flex-col h-full">
+          <div class="h-48 w-full overflow-hidden bg-light-surface-container-high relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5_auUYT3zIH-UehX6GeS9w3Cnnx0zbas489SDp6V_EunNhPPA7Ba61dDuoZ51Uc9ECgosP3T-fpRycf26I68LLQVAoS7HSIvalX6Y1exbLy6ogPl6LkqFMP-dqdyV60T_5RxXFTDHGlvn4_7eTz0ufCOYo6ID9swoBiD7evR4R6AZUy0uzQ9KVjR6LHV7LyVn8Ldh51UI3CXkfVDY1drAL0q_ostBKZJurPszaHAzSTswgHILIey2bh4csA" alt="Robotics Society autonomous rover workshop" class="w-full h-full object-cover" data-stitch-original-src="138213c95ba9a8ac===../../images/club_robotics_cover.jpg">
+            <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 text-light-primary font-body text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Technical</span>
+          </div>
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md flex-1">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center font-headline text-title-md shrink-0">RS</div>
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-md">Robotics &amp; Automation</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">President: <span class="text-light-on-surface font-medium">Meera Krishnan</span></p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-light-outline group-hover:text-light-primary">arrow_forward</span>
+          </div>
+        </button>
+
+        <!-- Club 3: Euphony Music & Cultural Guild -->
+        <button type="button" data-club-id="cultural" data-category="Cultural" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="club-card text-left group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change flex flex-col h-full">
+          <div class="h-48 w-full overflow-hidden bg-light-surface-container-high relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDZUDHw0nxa_tZ29r1UeAX-2zKE0F5c1KLk7Kzrycf_7AgFunPkhc7GS8uW-fjr_GcKd92EWeQADGSGjy5Sysu8R1sHCgZErrUrtpyX9CEWPKqX9_jk7KSP_NJSlU-BX41fdE7fdw6AI7ZC-SSlH_SNHMOQzZ0CLrZrtMM7g1044NgahHEwOpJlnY6-YKZf81r7JLdj-GbXfKvLbGe4URwbYO7Yqg0sNI782I0ouykRUKgzNKB7xwRPyWHteU8" alt="Euphony Music and Cultural Guild stage performance" class="w-full h-full object-cover" data-stitch-original-src="543d469180df7abd===../../images/club_cultural_cover.jpg">
+            <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 text-light-secondary font-body text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Cultural</span>
+          </div>
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md flex-1">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-tertiary text-light-on-tertiary flex items-center justify-center font-headline text-title-md shrink-0">EM</div>
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-md">Euphony Cultural Guild</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">President: <span class="text-light-on-surface font-medium">Rohan Deshmukh</span></p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-light-outline group-hover:text-light-primary">arrow_forward</span>
+          </div>
+        </button>
+
+        <!-- Club 4: Literary & Debate Society -->
+        <button type="button" data-club-id="literary" data-category="Literary" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="club-card text-left group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden hover:border-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change flex flex-col h-full">
+          <div class="h-48 w-full overflow-hidden bg-light-surface-container-high relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhDUEBde53xjEziuPL8r5mTQ70vSk6hyPVMSTIzFMFAc5kkqK5RJd9bEGThR0fv0PdzQqGVDb1-CNHFr37ePYu0ooZ22XtCcT91RIyWnbRQ0djPvqMM9TPPWuqWwGit8raEzpQ9kcAr6X_-kvfLXe-Iuv9kbYkkZhLroGxOpIlIeZuG0mhP-9MGcIikXlq-I5nx6W6xZfbw_CRd1ispsWASS80ZFum-T2l6srdAWwHByCOfdz_du_x1FixTns" alt="Literary and Debate Society seminar room" class="w-full h-full object-cover" data-stitch-original-src="d71943af646cafec===../../images/club_literary_cover.jpg">
+            <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 text-light-primary font-body text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Literary</span>
+          </div>
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md flex-1">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-headline text-title-md shrink-0">LD</div>
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary" data-design-text-token="headline-md">Literary &amp; Debate Society</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">President: <span class="text-light-on-surface font-medium">Ananya Verma</span></p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-light-outline group-hover:text-light-primary">arrow_forward</span>
+          </div>
+        </button>
+
+      </section>
+    </main>
+  </div>
+
+  <!-- Interactive Club Profile Modal (Opens on Clicking Any Club Card) -->
+  <div id="club-profile-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-lg">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto flex flex-col">
+      <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between sticky top-0 bg-light-surface-container-lowest z-10">
+        <div class="flex items-center gap-gutter-md">
+          <div id="modal-logo" class="w-11 h-11 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">AC</div>
+          <div>
+            <h2 id="modal-name" class="font-headline text-headline-md text-light-on-surface">ACM Student Chapter</h2>
+            <p id="modal-motto" class="font-body text-body-md text-light-on-surface-variant">&#34;Advancing Computing as a Science &amp; Profession&#34;</p>
+          </div>
+        </div>
+        <button id="close-modal" type="button" aria-label="Close club profile" class="w-9 h-9 rounded flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Goal, Domain & Objectives -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+            <h3 class="font-body text-label-lg text-light-primary mb-1">Domain &amp; Goal</h3>
+            <p id="modal-goal" class="font-body text-body-md text-light-on-surface-variant">Competitive programming, open-source engineering, and peer-led technical mentorship across all undergraduate batches.</p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+            <h3 class="font-body text-label-lg text-light-primary mb-1">Core Objectives</h3>
+            <p id="modal-objectives" class="font-body text-body-md text-light-on-surface-variant">Host weekly DSA bootcamps, organize CodeSprint National Hackathon, and prepare teams for ICPC Regionals.</p>
+          </div>
+        </div>
+
+        <!-- Management Committee -->
+        <div>
+          <h3 class="font-headline text-title-lg text-light-on-surface mb-gutter-sm">Management Committee</h3>
+          <div id="modal-committee" class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md"></div>
+        </div>
+
+        <!-- Past Events & Winners -->
+        <div>
+          <h3 class="font-headline text-title-lg text-light-on-surface mb-gutter-sm">Past Events &amp; Winners</h3>
+          <div id="modal-events" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+        </div>
+
+        <!-- Club Gallery -->
+        <div>
+          <h3 class="font-headline text-title-lg text-light-on-surface mb-gutter-sm">Club Gallery</h3>
+          <div id="modal-gallery" class="grid grid-cols-3 gap-gutter-sm"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="2a3a6b1bc1be7a10===../../images/club_acm_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||2a3a6b1bc1be7a10===../../images/club_acm_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||138213c95ba9a8ac===../../images/club_robotics_cover.jpg|||138213c95ba9a8ac===../../images/club_robotics_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||138213c95ba9a8ac===../../images/club_robotics_cover.jpg|||2a3a6b1bc1be7a10===../../images/club_acm_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||543d469180df7abd===../../images/club_cultural_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||543d469180df7abd===../../images/club_cultural_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||d71943af646cafec===../../images/club_literary_cover.jpg|||d71943af646cafec===../../images/club_literary_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||d71943af646cafec===../../images/club_literary_cover.jpg|||ebf6eaa9dd699903===../../images/campus_crest_hero.jpg|||543d469180df7abd===../../images/club_cultural_cover.jpg">
+    const sidebar = document.getElementById('sidebar');
+    const toggleBtn = document.getElementById('sidebar-toggle');
+    let collapsed = false;
+
+    toggleBtn.addEventListener('click', () => {
+      collapsed = !collapsed;
+      sidebar.classList.toggle('w-64', !collapsed);
+      sidebar.classList.toggle('w-[72px]', collapsed);
+      document.querySelectorAll('.sidebar-label').forEach(el => el.classList.toggle('hidden', collapsed));
+    });
+
+    document.querySelectorAll('.nav-dropdown-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (collapsed) {
+          collapsed = false;
+          sidebar.classList.add('w-64');
+          sidebar.classList.remove('w-[72px]');
+          document.querySelectorAll('.sidebar-label').forEach(el => el.classList.remove('hidden'));
+        }
+        const target = document.getElementById(btn.dataset.target);
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        target.classList.toggle('hidden', expanded);
+        const chevron = btn.querySelector('.dropdown-chevron');
+        if (chevron) chevron.textContent = expanded ? 'chevron_right' : 'expand_more';
+      });
+    });
+
+    // Category & Search Filtering
+    const cards = document.querySelectorAll('.club-card');
+    let activeCat = 'all';
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat;
+        document.querySelectorAll('.cat-btn').forEach(b => {
+          const isSel = b === btn;
+          b.className = isSel
+            ? 'cat-btn px-gutter-sm py-1 rounded-sm bg-light-surface-container-lowest text-light-primary font-body text-label-lg'
+            : 'cat-btn px-gutter-sm py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-body text-label-lg';
+        });
+        filterClubs();
+      });
+    });
+    document.getElementById('club-search').addEventListener('input', filterClubs);
+    function filterClubs() {
+      const q = document.getElementById('club-search').value.toLowerCase();
+      cards.forEach(c => {
+        const matchCat = activeCat === 'all' || c.dataset.category === activeCat;
+        const matchText = c.textContent.toLowerCase().includes(q);
+        c.classList.toggle('hidden', !(matchCat && matchText));
+      });
+    }
+
+    // Club Profile Modal Data
+    const clubData = {
+      acm: {
+        logo: 'AC',
+        name: 'ACM Student Chapter',
+        motto: '"Advancing Computing as a Science & Profession"',
+        goal: 'Competitive programming, open-source engineering, and peer-led technical mentorship across all undergraduate batches.',
+        objectives: 'Host weekly DSA bootcamps, organize CodeSprint National Hackathon, and prepare teams for ICPC Regionals.',
+        committee: [
+          { role: 'President', name: 'Aarav Sharma' },
+          { role: 'Vice President', name: 'Ishita Nair' },
+          { role: 'Coordinator', name: 'Kabir Mehta' },
+          { role: 'Treasurer', name: 'Sneha Kulkarni' }
+        ],
+        events: [
+          { title: 'CodeSprint 2025', winner: 'Team ByteForce (1st)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCwS_AYgHxYDeklVGAf1pBCuJHjUneJlrJnlWx8hhJvPD24JNCfLo2JIt5z8c3rMHlWy53cCUNQNw3mjQXfjpnWheMCG3FayROTX3EEwh6XTkSg32qzVyQ2LomjL-M0HUW0JAiB5ruGVt1Otypj0mrNUPHqaF46-RVCj-sSkM4ATbmLrujx4hSZf1NDY92g9G2hAxyf-abgSyZQLM6dleKkQOyrDOXDqf7sRlht8u9vsZkaOyY6s3ze' },
+          { title: 'Winter ICPC Mock', winner: 'Karan & Priya (Gold)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg' }
+        ],
+        gallery: ['https://lh3.googleusercontent.com/aida/ALJJyrCwS_AYgHxYDeklVGAf1pBCuJHjUneJlrJnlWx8hhJvPD24JNCfLo2JIt5z8c3rMHlWy53cCUNQNw3mjQXfjpnWheMCG3FayROTX3EEwh6XTkSg32qzVyQ2LomjL-M0HUW0JAiB5ruGVt1Otypj0mrNUPHqaF46-RVCj-sSkM4ATbmLrujx4hSZf1NDY92g9G2hAxyf-abgSyZQLM6dleKkQOyrDOXDqf7sRlht8u9vsZkaOyY6s3ze', 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg', 'https://lh3.googleusercontent.com/aida/ALJJyrB5_auUYT3zIH-UehX6GeS9w3Cnnx0zbas489SDp6V_EunNhPPA7Ba61dDuoZ51Uc9ECgosP3T-fpRycf26I68LLQVAoS7HSIvalX6Y1exbLy6ogPl6LkqFMP-dqdyV60T_5RxXFTDHGlvn4_7eTz0ufCOYo6ID9swoBiD7evR4R6AZUy0uzQ9KVjR6LHV7LyVn8Ldh51UI3CXkfVDY1drAL0q_ostBKZJurPszaHAzSTswgHILIey2bh4csA']
+      },
+      robotics: {
+        logo: 'RS',
+        name: 'Robotics & Automation Society',
+        motto: '"Engineering Autonomous Systems for Real-World Impact"',
+        goal: 'Hands-on embedded systems, ROS2 navigation, drone kinematics, and hardware prototyping.',
+        objectives: 'Represent the institute at Robocon, run freshman soldering labs, and maintain the 24/7 Makerspace.',
+        committee: [
+          { role: 'President', name: 'Meera Krishnan' },
+          { role: 'Vice President', name: 'Devansh Joshi' },
+          { role: 'Coordinator', name: 'Riya Bansal' },
+          { role: 'Treasurer', name: 'Vikram Rao' }
+        ],
+        events: [
+          { title: 'RoboWars Arena 2025', winner: 'Team TitanMech (1st)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB5_auUYT3zIH-UehX6GeS9w3Cnnx0zbas489SDp6V_EunNhPPA7Ba61dDuoZ51Uc9ECgosP3T-fpRycf26I68LLQVAoS7HSIvalX6Y1exbLy6ogPl6LkqFMP-dqdyV60T_5RxXFTDHGlvn4_7eTz0ufCOYo6ID9swoBiD7evR4R6AZUy0uzQ9KVjR6LHV7LyVn8Ldh51UI3CXkfVDY1drAL0q_ostBKZJurPszaHAzSTswgHILIey2bh4csA' },
+          { title: 'Autonomous Drone Cup', winner: 'AeroSquad (Best Nav)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg' }
+        ],
+        gallery: ['https://lh3.googleusercontent.com/aida/ALJJyrB5_auUYT3zIH-UehX6GeS9w3Cnnx0zbas489SDp6V_EunNhPPA7Ba61dDuoZ51Uc9ECgosP3T-fpRycf26I68LLQVAoS7HSIvalX6Y1exbLy6ogPl6LkqFMP-dqdyV60T_5RxXFTDHGlvn4_7eTz0ufCOYo6ID9swoBiD7evR4R6AZUy0uzQ9KVjR6LHV7LyVn8Ldh51UI3CXkfVDY1drAL0q_ostBKZJurPszaHAzSTswgHILIey2bh4csA', 'https://lh3.googleusercontent.com/aida/ALJJyrCwS_AYgHxYDeklVGAf1pBCuJHjUneJlrJnlWx8hhJvPD24JNCfLo2JIt5z8c3rMHlWy53cCUNQNw3mjQXfjpnWheMCG3FayROTX3EEwh6XTkSg32qzVyQ2LomjL-M0HUW0JAiB5ruGVt1Otypj0mrNUPHqaF46-RVCj-sSkM4ATbmLrujx4hSZf1NDY92g9G2hAxyf-abgSyZQLM6dleKkQOyrDOXDqf7sRlht8u9vsZkaOyY6s3ze', 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg']
+      },
+      cultural: {
+        logo: 'EM',
+        name: 'Euphony Cultural Guild',
+        motto: '"Celebrating Music, Theatre & Campus Expression"',
+        goal: 'Foster performing arts, acoustic ensembles, and annual cultural festivals on campus.',
+        objectives: 'Curate Euphony Acoustic Nights, train freshmen bands, and lead inter-collegiate fest delegations.',
+        committee: [
+          { role: 'President', name: 'Rohan Deshmukh' },
+          { role: 'Vice President', name: 'Tara Sengupta' },
+          { role: 'Coordinator', name: 'Nikhil Verma' },
+          { role: 'Treasurer', name: 'Aditi Kapoor' }
+        ],
+        events: [
+          { title: 'Harmonia Unplugged', winner: 'The Acoustic Collective', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDZUDHw0nxa_tZ29r1UeAX-2zKE0F5c1KLk7Kzrycf_7AgFunPkhc7GS8uW-fjr_GcKd92EWeQADGSGjy5Sysu8R1sHCgZErrUrtpyX9CEWPKqX9_jk7KSP_NJSlU-BX41fdE7fdw6AI7ZC-SSlH_SNHMOQzZ0CLrZrtMM7g1044NgahHEwOpJlnY6-YKZf81r7JLdj-GbXfKvLbGe4URwbYO7Yqg0sNI782I0ouykRUKgzNKB7xwRPyWHteU8' },
+          { title: 'Spring Cultural Fest', winner: 'StageCraft Drama (1st)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg' }
+        ],
+        gallery: ['https://lh3.googleusercontent.com/aida/ALJJyrDZUDHw0nxa_tZ29r1UeAX-2zKE0F5c1KLk7Kzrycf_7AgFunPkhc7GS8uW-fjr_GcKd92EWeQADGSGjy5Sysu8R1sHCgZErrUrtpyX9CEWPKqX9_jk7KSP_NJSlU-BX41fdE7fdw6AI7ZC-SSlH_SNHMOQzZ0CLrZrtMM7g1044NgahHEwOpJlnY6-YKZf81r7JLdj-GbXfKvLbGe4URwbYO7Yqg0sNI782I0ouykRUKgzNKB7xwRPyWHteU8', 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg', 'https://lh3.googleusercontent.com/aida/ALJJyrAhDUEBde53xjEziuPL8r5mTQ70vSk6hyPVMSTIzFMFAc5kkqK5RJd9bEGThR0fv0PdzQqGVDb1-CNHFr37ePYu0ooZ22XtCcT91RIyWnbRQ0djPvqMM9TPPWuqWwGit8raEzpQ9kcAr6X_-kvfLXe-Iuv9kbYkkZhLroGxOpIlIeZuG0mhP-9MGcIikXlq-I5nx6W6xZfbw_CRd1ispsWASS80ZFum-T2l6srdAWwHByCOfdz_du_x1FixTns']
+      },
+      literary: {
+        logo: 'LD',
+        name: 'Literary & Debate Society',
+        motto: '"Sharp Minds, Clear Arguments, Timeless Prose"',
+        goal: 'Parliamentary debate, Model UN, creative writing, and the official campus magazine.',
+        objectives: 'Host the National Parliamentary Debate, publish two semesterly journals, and run communication workshops.',
+        committee: [
+          { role: 'President', name: 'Ananya Verma' },
+          { role: 'Vice President', name: 'Siddharth Menon' },
+          { role: 'Coordinator', name: 'Pooja Iyer' },
+          { role: 'Treasurer', name: 'Arjun Malhotra' }
+        ],
+        events: [
+          { title: 'All-India Parliamentary Debate', winner: 'Ananya & Siddharth', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAhDUEBde53xjEziuPL8r5mTQ70vSk6hyPVMSTIzFMFAc5kkqK5RJd9bEGThR0fv0PdzQqGVDb1-CNHFr37ePYu0ooZ22XtCcT91RIyWnbRQ0djPvqMM9TPPWuqWwGit8raEzpQ9kcAr6X_-kvfLXe-Iuv9kbYkkZhLroGxOpIlIeZuG0mhP-9MGcIikXlq-I5nx6W6xZfbw_CRd1ispsWASS80ZFum-T2l6srdAWwHByCOfdz_du_x1FixTns' },
+          { title: 'Campus MUN 2025', winner: 'Best Delegate: R. Sen', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg' }
+        ],
+        gallery: ['https://lh3.googleusercontent.com/aida/ALJJyrAhDUEBde53xjEziuPL8r5mTQ70vSk6hyPVMSTIzFMFAc5kkqK5RJd9bEGThR0fv0PdzQqGVDb1-CNHFr37ePYu0ooZ22XtCcT91RIyWnbRQ0djPvqMM9TPPWuqWwGit8raEzpQ9kcAr6X_-kvfLXe-Iuv9kbYkkZhLroGxOpIlIeZuG0mhP-9MGcIikXlq-I5nx6W6xZfbw_CRd1ispsWASS80ZFum-T2l6srdAWwHByCOfdz_du_x1FixTns', 'https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg', 'https://lh3.googleusercontent.com/aida/ALJJyrDZUDHw0nxa_tZ29r1UeAX-2zKE0F5c1KLk7Kzrycf_7AgFunPkhc7GS8uW-fjr_GcKd92EWeQADGSGjy5Sysu8R1sHCgZErrUrtpyX9CEWPKqX9_jk7KSP_NJSlU-BX41fdE7fdw6AI7ZC-SSlH_SNHMOQzZ0CLrZrtMM7g1044NgahHEwOpJlnY6-YKZf81r7JLdj-GbXfKvLbGe4URwbYO7Yqg0sNI782I0ouykRUKgzNKB7xwRPyWHteU8']
+      }
+    };
+
+    const modal = document.getElementById('club-profile-modal');
+    cards.forEach(c => {
+      c.addEventListener('click', () => {
+        const d = clubData[c.dataset.clubId];
+        document.getElementById('modal-logo').textContent = d.logo;
+        document.getElementById('modal-name').textContent = d.name;
+        document.getElementById('modal-motto').textContent = d.motto;
+        document.getElementById('modal-goal').textContent = d.goal;
+        document.getElementById('modal-objectives').textContent = d.objectives;
+
+        document.getElementById('modal-committee').innerHTML = d.committee.map(m => `
+          <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <p class="font-body text-label-sm text-light-outline">${m.role}</p>
+            <p class="font-body text-label-lg text-light-on-surface">${m.name}</p>
+          </div>
+        `).join('');
+
+        document.getElementById('modal-events').innerHTML = d.events.map(e => `
+          <div class="rounded border border-light-outline-variant overflow-hidden flex items-center gap-gutter-sm bg-light-surface-container-lowest">
+            <img src="${e.img}" alt="${e.title}" class="w-24 h-20 object-cover shrink-0">
+            <div class="p-gutter-sm">
+              <p class="font-body text-label-lg text-light-on-surface">${e.title}</p>
+              <p class="font-body text-label-sm text-light-secondary">Winner: ${e.winner}</p>
+            </div>
+          </div>
+        `).join('');
+
+        document.getElementById('modal-gallery').innerHTML = d.gallery.map(src => `
+          <img src="${src}" alt="${d.name} gallery photo" class="w-full h-28 object-cover rounded border border-light-outline-variant">
+        `).join('');
+
+        modal.classList.remove('hidden');
+      });
+    });
+
+    document.getElementById('close-modal').addEventListener('click', () => modal.classList.add('hidden'));
+    modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+  </script>
+
+
+</body></html>

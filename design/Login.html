@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — CampusSphere Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80a70352210021dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#162D59',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001840',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-tertiary': '#2C1400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE2',
+        'light-on-tertiary-container': '#4C2701',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E1E2EC',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D0',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C6FB',
+        'dark-primary': '#B1C6FB',
+        'dark-on-primary': '#182F5B',
+        'dark-primary-container': '#162D59',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#6E3900',
+        'dark-on-secondary-container': '#FFDCC3',
+        'dark-tertiary': '#F8BA87',
+        'dark-on-tertiary': '#4C2701',
+        'dark-tertiary-container': '#4A2500',
+        'dark-on-tertiary-container': '#FFDCC2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D0',
+        'dark-outline': '#8E909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#495E8C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Top Utility Header with Home / Login Switcher -->
+  <header class="w-full h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between sticky top-0 z-30">
+    <a href="../dashboard/Dashboard.html" class="flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">CS</div>
+      <div>
+        <span class="font-headline text-title-lg text-light-on-surface block leading-none" data-design-text-token="title-lg">CampusSphere</span>
+        <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">National Institute of Technology · Portal</span>
+      </div>
+    </a>
+
+    <nav aria-label="Portal switch" class="flex items-center gap-gutter-sm">
+      <a href="../dashboard/Dashboard.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+        <span class="font-body text-label-lg" data-design-text-token="label-lg">Home</span>
+      </a>
+      <a href="../login/Login.html" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+        <span class="font-body text-label-lg" data-design-text-token="label-lg">Login</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Main Auth Split Layout -->
+  <main class="flex-1 flex items-center justify-center p-gutter-lg">
+    <div class="w-full max-w-5xl bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+
+      <!-- Left Editorial Campus Panel -->
+      <section class="lg:col-span-5 bg-light-primary text-light-on-primary p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/15 text-light-on-primary font-body text-label-sm" data-design-text-token="label-sm">
+            Academic Session 2026–27
+          </span>
+          <h1 class="font-headline text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">
+            One campus workspace for clubs, academics, and placements.
+          </h1>
+          <p class="font-body text-body-md text-light-on-primary/80 text-pretty" data-design-text-token="body-md">
+            Sign in with your institute credentials to track placement drives, manage student organizations, or review AI-assisted readiness analytics.
+          </p>
+        </div>
+
+        <div class="rounded overflow-hidden border border-light-on-primary/20">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_tiiknfmYXrMW5HIWHsWVgP0tAiUw_GWioxt-BGGCCj3a_DKiKKpBfK10dkD461Udtv7fvBluXqIacAkYTR_N55KbxugHtSW3rHpadksvi3LuK19aGAWh_HYb54HHYtBtMEUGxILi32lVVrfvI2dTuF2aADkfuC5HAOU4AHEIzAz1PJ5RODDtSKZEYHJeYBcIDZq0EHEJqnqSytCHXfgf-fd-CG3hAMbQztCXXp2ymmWF3Ml054d4Bmg" alt="University campus courtyard in morning sunlight" class="w-full h-44 object-cover" data-stitch-original-src="ebf6eaa9dd699903===../../images/campus_crest_hero.jpg">
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-on-primary/20">
+          <div>
+            <span class="font-mono text-title-md text-light-on-primary tabular-nums block" data-design-text-token="title-md">42</span>
+            <span class="font-body text-label-sm text-light-on-primary/75" data-design-text-token="label-sm">Active Clubs</span>
+          </div>
+          <div>
+            <span class="font-mono text-title-md text-light-on-primary tabular-nums block" data-design-text-token="title-md">118</span>
+            <span class="font-body text-label-sm text-light-on-primary/75" data-design-text-token="label-sm">Recruiters</span>
+          </div>
+          <div>
+            <span class="font-mono text-title-md text-light-on-primary tabular-nums block" data-design-text-token="title-md">94.2%</span>
+            <span class="font-body text-label-sm text-light-on-primary/75" data-design-text-token="label-sm">Placement Rate</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Role-Based Login Form -->
+      <section class="lg:col-span-7 p-gutter-xl flex flex-col justify-center gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sign in to CampusSphere</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Select your portal role to continue.
+          </p>
+        </div>
+
+        <!-- 4-Role Segmented Switcher -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Portal roles" class="grid grid-cols-2 sm:grid-cols-4 p-1 rounded bg-light-surface-container border border-light-outline-variant gap-1">
+            <button type="button" role="tab" data-role="student" aria-selected="true" class="role-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant/60 transition-colors duration-state-change text-center">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Student</span>
+            </button>
+            <button type="button" role="tab" data-role="club" aria-selected="false" class="role-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change text-center">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Club Mgmt</span>
+            </button>
+            <button type="button" role="tab" data-role="tnp" aria-selected="false" class="role-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change text-center">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">TNP Coord</span>
+            </button>
+            <button type="button" role="tab" data-role="admin" aria-selected="false" class="role-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change text-center">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Admin</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Role Context Banner -->
+        <div id="role-banner" class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span id="role-icon" class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">school</span>
+            <div>
+              <p id="role-title" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Student Portal Access</p>
+              <p id="role-desc" class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">View club drives, placement prep sheets, AI analysis &amp; academic profile.</p>
+            </div>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-mono text-label-sm shrink-0" id="role-badge" data-design-text-token="label-sm">ROLE: STD</span>
+        </div>
+
+        <!-- Login Form -->
+        <form id="login-form" class="flex flex-col gap-gutter-md" onsubmit="event.preventDefault(); window.location.href=&#39;../dashboard/Dashboard.html&#39;;">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span id="id-label" class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Enrollment Number or Institute Email</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 pointer-events-none" aria-hidden="true">badge</span>
+              <input id="id-input" type="text" value="2023BCS0418" placeholder="e.g. 2023BCS0418" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Password</span>
+              <a href="#forgot" class="font-body text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">Forgot password?</a>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="password-input" type="password" value="••••••••••••" placeholder="Enter your password" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between pt-gutter-xs">
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Keep me signed in for 14 days</span>
+            </label>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded bg-light-primary text-light-on-primary hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change">
+            <span class="font-body text-label-lg" id="submit-btn-text" data-design-text-token="label-lg">Sign in as Student</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const roleConfig = {
+      student: {
+        icon: 'school',
+        title: 'Student Portal Access',
+        desc: 'View club drives, placement prep sheets, AI analysis & academic profile.',
+        badge: 'ROLE: STD',
+        label: 'Enrollment Number or Institute Email',
+        placeholder: 'e.g. 2023BCS0418',
+        sampleId: '2023BCS0418',
+        btn: 'Sign in as Student'
+      },
+      club: {
+        icon: 'groups',
+        title: 'Club Management Console',
+        desc: 'Publish club events, manage recruitment forms, and update member rosters.',
+        badge: 'ROLE: CLB',
+        label: 'Club Coordinator ID',
+        placeholder: 'e.g. club.acm@college.edu',
+        sampleId: 'club.acm@college.edu',
+        btn: 'Sign in as Club Management'
+      },
+      tnp: {
+        icon: 'work',
+        title: 'T&P Coordinator Desk',
+        desc: 'Schedule campus drives, verify student eligibility, and update placement records.',
+        badge: 'ROLE: TNP',
+        label: 'T&P Officer ID',
+        placeholder: 'e.g. tnp.officer@college.edu',
+        sampleId: 'tnp.officer@college.edu',
+        btn: 'Sign in as TNP Coordinator'
+      },
+      admin: {
+        icon: 'admin_panel_settings',
+        title: 'Institute Administration',
+        desc: 'Manage academic calendar, holiday notices, exam schedules, and role permissions.',
+        badge: 'ROLE: ADM',
+        label: 'Administrator ID',
+        placeholder: 'e.g. registrar@college.edu',
+        sampleId: 'registrar@college.edu',
+        btn: 'Sign in as Admin'
+      }
+    };
+
+    const tabs = document.querySelectorAll('.role-tab');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const role = tab.dataset.role;
+        const cfg = roleConfig[role];
+        tabs.forEach(t => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.className = active
+            ? 'role-tab px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant/60 transition-colors duration-state-change text-center'
+            : 'role-tab px-gutter-sm py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change text-center';
+        });
+        document.getElementById('role-icon').textContent = cfg.icon;
+        document.getElementById('role-title').textContent = cfg.title;
+        document.getElementById('role-desc').textContent = cfg.desc;
+        document.getElementById('role-badge').textContent = cfg.badge;
+        document.getElementById('id-label').textContent = cfg.label;
+        document.getElementById('id-input').placeholder = cfg.placeholder;
+        document.getElementById('id-input').value = cfg.sampleId;
+        document.getElementById('submit-btn-text').textContent = cfg.btn;
+      });
+    });
+  </script>
+
+
+</body></html>
